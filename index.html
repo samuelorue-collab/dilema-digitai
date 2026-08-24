@@ -6,7 +6,141 @@
   <title>Dilemas Digitais & Soluções</title>
   <style>
     :root {
-      --bg-color: #0f172a;
+      --bg-color: #1b0f2a;
+      --card-bg: #1e293b;
+      --accent: #38bdf8;
+      --text: #f8fafc;
+      --text-muted: #94a3b8;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+      margin-bottom: 3rem;
+    body {
+      background-color: var(--bg-color);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 2rem;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+      margin-bottom: 3rem;
+
+      margin-bottom: 3rem;
+    header h1 {
+      font-size: 2.5rem;
+      color: var(--accent);
+      margin-bottom: 0.5rem;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin-bottom: 3rem;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      background-color: var(--card-bg);
+      border-radius: 12px;
+      padding: 1.5rem;
+      border: 1px solid #334155;
+    }
+
+    .card h2 {
+      font-size: 1.25rem;
+      margin-bottom: 0.75rem;
+      color: #3f51f4; /* Destaque para o problema */
+    }
+
+    .card p {
+      color: var(--text-muted);
+      margin-bottom: 1rem;
+      font-size: 0.95rem;
+    }
+
+    .solution {
+      background-color: #0f172a;
+      border-left: 4px solid var(--accent);
+      padding: 0.75rem 1rem;
+      margin-bottom: 3rem;
+      border-radius: 0 8px 8px 0;
+    }
+
+      margin-bottom: 3rem;
+    .solution h3 {
+      font-size: 1rem;
+      color: var(--accent);
+      margin-bottom: 0.25rem;
+    }
+      margin-bottom: 3rem;
+
+    .solution p {
+      margin-bottom: 0;
+      margin-bottom: 3rem;
+      color: var(--text);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Dilemas Digitais</h1>
+    <p>Compreendendo os impactos da tecnologia e construindo soluções conscientes.</p>
+  </header>
+      margin-bottom: 3rem;
+
+  <main class="container">
+    <!-- Dilema 1 -->
+    <article class="card">
+      <h2>1. Algoritmos e Vício Digital</h2>
+      <p>As plataformas são desenhadas para reter a atenção através do ganho contínuo de dopamina, levando ao uso compulsivo e à perda de foco em atividades diárias.</p>
+      <div class="solution">
+        <h3>Proposta de Solução:</h3>
+        <p>Implementação de pausas compulsórias personalizadas, limitação diária de notificações e design de interfaces focadas em "bem-estar digital" e não apenas no engajamento.</p>
+      </div>
+    </article>
+
+    <!-- Dilema 2 -->
+    <article class="card">
+      <h2>2. Privacidade e Coleta de Dados</h2>
+      <p>Dados pessoais são frequentemente rastreados e comercializados sem o consentimento real ou a compreensão clara dos usuários sobre o alcance dessa coleta.</p>
+      <div class="solution">
+        <h3>Proposta de Solução:</h3>
+        <p>Adoção do princípio de "Privacidade por Padrão" (*Privacy by Default*), transparência total via termos sintéticos e regulamentação rígida sobre a venda de dados a terceiros.</p>
+      </div>
+    </article>
+
+    <!-- Dilema 3 -->
+    <article class="card">
+      <h2>3. Desinformação e Bolhas de Bolha</h2>
+      <p>Sistemas de recomendação tendem a priorizar conteúdos polêmicos ou sensacionalistas para aumentar cliques, dividindo opiniões e espalhando fakenews.</p>
+      <div class="solution">
+        <h3>Proposta de Solução:</h3>
+        <p>Incentivo à literacia digital nas escolas, verificação independente de fatos (*fact-checking*) e alteração nos algoritmos para priorizar fontes de alta reputação.</p>
+      </div>
+    </article>
+  </main>
+      margin-bottom: 3rem;
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dilemas Digitais & Soluções</title>
+  <style>
+    :root {
+      --bg-color: #81251f;
       --card-bg: #1e293b;
       --accent: #38bdf8;
       --text: #f8fafc;
@@ -50,7 +184,7 @@
       background-color: var(--card-bg);
       border-radius: 12px;
       padding: 1.5rem;
-      border: 1px solid #334155;
+      border: 1px solid #28aa33;
     }
 
     .card h2 {
@@ -123,5 +257,7 @@
     </article>
   </main>
 
+</body>
+</html>
 </body>
 </html>
